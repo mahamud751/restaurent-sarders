@@ -24,7 +24,7 @@ export const qk = {
 export const DEFAULT_SETTINGS: Settings = {
   id: "default",
   restaurantName: "Sarder's Kitchen",
-  tagline: "Crispy spicy chicken, creamy pasta, burgers & fresh juice bar in Mirpur 10",
+  tagline: "Eat outside the box",
   address: "House #08, Road #06, Block-C, Mirpur 10, Dhaka",
   phone: "+880 1675-456143",
   email: "hello@sarderskitchen.com",

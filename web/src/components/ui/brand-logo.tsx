@@ -24,7 +24,7 @@ export function BrandLogo({ src, alt = "Sarder's Kitchen", size = "md", classNam
   return (
     <span
       className={cn(
-        "relative inline-flex shrink-0 items-center justify-center overflow-hidden bg-slate-950 shadow-glow ring-1 ring-white/10",
+        "relative inline-flex shrink-0 items-center justify-center overflow-hidden bg-[#FFFBF0] shadow-glow ring-1 ring-black/10 dark:ring-white/15",
         SIZE_CLASSES[size],
         className,
       )}

@@ -11,7 +11,7 @@ const jakarta = Plus_Jakarta_Sans({
 
 export const metadata: Metadata = {
   title: {
-    default: "Sarder's Kitchen — Modern kitchen, timeless taste",
+    default: "Sarder's Kitchen — Eat outside the box",
     template: "%s · Sarder's Kitchen",
   },
   description: "Sarder's Kitchen restaurant — explore our menu, book a table, and manage service with Sarder's Kitchen POS.",
